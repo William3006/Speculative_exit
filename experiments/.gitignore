@@ -1,0 +1,8 @@
+.venv/
+results/
+__pycache__/
+*.pyc
+*.pth
+*.bin
+*.safetensors
+.env
